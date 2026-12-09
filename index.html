@@ -1,0 +1,316 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SECURENET | Ciberseguridad</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- CABECERA Y LOGO -->
+  <header>
+    <div class="cabecera">
+      <a href="#" class="logo" onclick="mostrarPagina('portada')">
+        <span class="escudo">🛡</span>
+        SECURE<span class="dorado">NET</span>
+      </a>
+    </div>
+
+    <!-- MENU -->
+    <nav>
+      <button class="activo" onclick="mostrarPagina('portada', this)">⌂ Portada</button>
+      <button onclick="mostrarPagina('servicios', this)">⚙ Servicios</button>
+      <button onclick="mostrarPagina('contactos', this)">☎ Contactos</button>
+      <button onclick="mostrarPagina('precios', this)">◆ Precios</button>
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- PORTADA -->
+    <section id="portada" class="pagina activa">
+
+      <div class="banner">
+        <img src="Portada cibernética de SECURENET.png" alt="Imagen de ciberseguridad SECURENET">
+      </div>
+
+      <div class="contenedor hero">
+
+        <div class="texto-hero">
+          <span class="etiqueta">PROTEGEMOS TU MUNDO DIGITAL</span>
+
+          <h1>Bienvenido a <span>SECURENET</span></h1>
+
+          <p>
+            Somos una empresa especializada en ciberseguridad.
+            Ayudamos a personas y empresas a proteger sus ordenadores,
+            redes y datos frente a las amenazas digitales.
+          </p>
+
+          <p>
+            Nuestro objetivo es ofrecer soluciones informáticas
+            seguras, modernas y adaptadas a cada cliente.
+          </p>
+
+          <button class="boton" onclick="mostrarPagina('servicios')">
+            Siguiente →
+          </button>
+        </div>
+
+        <div class="imagen-portada">
+          <img
+            src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1000&q=85"
+            alt="Candado y seguridad informática">
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="pagina">
+
+      <div class="contenedor">
+
+        <span class="etiqueta">LO QUE OFRECEMOS</span>
+        <h1>Nuestros servicios</h1>
+
+        <p class="introduccion">
+          Ofrecemos soluciones para proteger los dispositivos,
+          las redes y la información de nuestros clientes.
+        </p>
+
+        <div class="tarjetas">
+
+          <article class="tarjeta">
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80" alt="Protección antivirus">
+            <div class="contenido">
+              <h3>Protección antivirus</h3>
+              <p>Instalamos herramientas para detectar virus y programas peligrosos.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80" alt="Revisión de seguridad">
+            <div class="contenido">
+              <h3>Revisión de seguridad</h3>
+              <p>Revisamos ordenadores y redes para encontrar fallos de seguridad.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=800&q=80" alt="Copias de seguridad">
+            <div class="contenido">
+              <h3>Copias de seguridad</h3>
+              <p>Configuramos copias para evitar la pérdida de archivos importantes.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80" alt="Seguridad de redes">
+            <div class="contenido">
+              <h3>Seguridad de redes</h3>
+              <p>Configuramos redes Wi-Fi y routers para mejorar su protección.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=800&q=80" alt="Formación digital">
+            <div class="contenido">
+              <h3>Formación digital</h3>
+              <p>Enseñamos a reconocer correos falsos y enlaces sospechosos.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="Asistencia informática">
+            <div class="contenido">
+              <h3>Asistencia informática</h3>
+              <p>Ayudamos a resolver problemas de seguridad y configuración.</p>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="navegacion">
+          <button class="boton" onclick="mostrarPagina('contactos')">
+            Siguiente →
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- CONTACTOS -->
+    <section id="contactos" class="pagina">
+
+      <div class="contenedor">
+
+        <span class="etiqueta">ESTAMOS PARA AYUDARTE</span>
+        <h1>Contactos</h1>
+
+        <p class="introduccion">
+          Ponte en contacto con SECURENET para recibir información
+          sobre nuestros servicios.
+        </p>
+
+        <div class="contactos">
+
+          <div class="caja">
+            <h2>Información de contacto</h2>
+
+            <p><strong>Empresa:</strong> SECURENET</p>
+            <p><strong>Correo:</strong> contacto@securenet-ejemplo.es</p>
+            <p><strong>Teléfono:</strong> 600 123 456</p>
+            <p><strong>Dirección:</strong> Calle de la Tecnología, 12, Lucena</p>
+            <p><strong>Horario:</strong> Lunes a viernes, de 9:00 a 18:00</p>
+          </div>
+
+          <div class="caja">
+            <h2>Redes sociales</h2>
+
+            <p>Síguenos en nuestras redes sociales.</p>
+
+            <div class="redes">
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+              <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+
+            <p class="nota">
+              Los datos de contacto son ficticios y se han creado
+              para el proyecto escolar.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="navegacion">
+          <button class="boton" onclick="mostrarPagina('precios')">
+            Siguiente →
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- PRECIOS -->
+    <section id="precios" class="pagina">
+
+      <div class="contenedor">
+
+        <span class="etiqueta">NUESTRAS TARIFAS</span>
+        <h1>Lista de precios</h1>
+
+        <p class="introduccion">
+          Estos son los precios orientativos de los servicios
+          que ofrecemos en SECURENET.
+        </p>
+
+        <div class="lista-precios">
+
+          <div class="precio">
+            <span>Instalación de antivirus</span>
+            <strong>25 €</strong>
+          </div>
+
+          <div class="precio">
+            <span>Revisión de seguridad</span>
+            <strong>35 €</strong>
+          </div>
+
+          <div class="precio">
+            <span>Copias de seguridad</span>
+            <strong>30 €</strong>
+          </div>
+
+          <div class="precio">
+            <span>Configuración de Wi-Fi</span>
+            <strong>40 €</strong>
+          </div>
+
+          <div class="precio">
+            <span>Formación digital</span>
+            <strong>20 €</strong>
+          </div>
+
+          <div class="precio">
+            <span>Asistencia informática</span>
+            <strong>18 €/hora</strong>
+          </div>
+
+          <div class="precio">
+            <span>Revisión para empresas</span>
+            <strong>90 €</strong>
+          </div>
+
+          <div class="precio">
+            <span>Mantenimiento mensual</span>
+            <strong>60 €/mes</strong>
+          </div>
+
+        </div>
+
+        <p class="nota">
+          *Precios de ejemplo para el proyecto escolar.
+        </p>
+
+        <div class="navegacion">
+          <button class="boton" onclick="mostrarPagina('portada')">
+            Volver a la portada
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- PIE DE PAGINA -->
+  <footer>
+    © 2026 SECURENET · Proyecto escolar de ciberseguridad
+    <p>La seguridad empieza contigo.</p>
+  </footer>
+
+
+  <!-- JAVASCRIPT -->
+  <script>
+
+    function mostrarPagina(id, botonPulsado) {
+
+      document.querySelectorAll(".pagina").forEach(pagina => {
+        pagina.classList.remove("activa");
+      });
+
+      document.getElementById(id).classList.add("activa");
+
+      document.querySelectorAll("nav button").forEach(boton => {
+        boton.classList.remove("activo");
+      });
+
+      const orden = ["portada", "servicios", "contactos", "precios"];
+      const posicion = orden.indexOf(id);
+
+      if (posicion !== -1) {
+        document.querySelectorAll("nav button")[posicion]
+          .classList.add("activo");
+      }
+
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    }
+
+  </script>
+
+</body>
+</html>
